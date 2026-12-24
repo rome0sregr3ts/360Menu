@@ -6,6 +6,7 @@ which naturally makes things alot easier for execution. This script will also be
 of games.
 
 #Supported games, personally tested:
+
 Valley Prison, Emergency Response Australia, Emergency Hamburg, Arsenal (of course), Oakland Psychiatric Hospital and just about any other game that doesn't deviate from using Roblox's standard head or body code.
 
 ## This is the list of full features, listed by blade:!
@@ -17,6 +18,10 @@ Games - Shows Player count, FPS, Ping, Server Runtime and the Place ID. Below, t
 Main (shows display name in blade) - Friends tab shows all players in the game - Assorted quick access options related to aiming.
 
 Media - All aiming options, with team/esp options and a dedicated player tracker esp by typing in part or all of their username.
+
+Also has full controller support, but can be used with PC. 
+
+## Visit my rscripts.net profile for the loadstring, or look at the loadstring.txt file in the repo!
 
 Settings - Keybinds section (Default guide key is set to LeftMeta, while the aim assist *wink wink* keybind is T), a few stray menu options and a couple of debug ones.
 
