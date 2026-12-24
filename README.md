@@ -24,6 +24,7 @@ Also has full controller support, but can be used with PC.
 Settings - Keybinds section (Default guide key is set to LeftMeta, while the aim assist *wink wink* keybind is T), a few stray menu options and a couple of debug ones.
 
 ## Visit my rscripts.net profile for the loadstring, or look at the loadstring.txt file in the repo!
+(https://rscripts.net/@rome0s_regr3ts)
 
 I hope you have fun with my menu!
 
