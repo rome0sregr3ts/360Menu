@@ -5,7 +5,7 @@ This repo will hold the raw .lua commit for this file, as it needs to be here fo
 which naturally makes things alot easier for execution. This script will also be on rscripts.net, and supports a variety
 of games.
 
-#Supported games, personally tested:
+## Supported games, personally tested:
 
 Valley Prison, Emergency Response Australia, Emergency Hamburg, Arsenal (of course), Oakland Psychiatric Hospital and just about any other game that doesn't deviate from using Roblox's standard head or body code.
 
